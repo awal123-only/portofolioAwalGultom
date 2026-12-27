@@ -1,120 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>Awal Marudut Gultom | Cyber Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Awal Marudut Gultom, Bug Hunter</title>
+<meta name="claude:search" content="Portofolio satu halaman milik Awal Marudut Gultom, bug hunter. Berisi reward bug bounty, ringkasan temuan, dan cara kerja. Tampilannya seperti lembar laporan kerentanan.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f6;--ink:#14213d;--soft:#4d5a75;--line:#c5cddd;--mark:#ffd23f;--blue:#2447d8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#101a30;--ink:#eef1f6;--soft:#aab5cf;--line:#31405f;--blue:#8fa6ff}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#101a30;--ink:#eef1f6;--soft:#aab5cf;--line:#31405f;--blue:#8fa6ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",sans-serif}
+main{max-width:760px;margin:auto;padding:48px 22px}
+h1,h2,h3,.sum{font-family:"Bricolage Grotesque",sans-serif;line-height:1.05}
+h1{font-size:clamp(2.8rem,12vw,5.4rem);font-weight:800;margin:0 0 20px;letter-spacing:-.02em}
+h2{font-size:1.8rem;margin:64px 0 16px}
+h3{margin:0 0 4px;font-size:1.3rem}
+p{margin:0 0 12px;max-width:62ch}
+.soft{color:var(--soft)}
+.row{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding:22px 0;border-top:2px solid var(--line);align-items:start}
+.sum{font-size:clamp(1.5rem,6vw,2.4rem);font-weight:800}
+.paid .sum{background:var(--mark);color:#14213d;padding:4px 10px}
+.wait .sum{font-size:1.1rem;border:2px dashed var(--blue);color:var(--blue);padding:8px 10px}
+ul{padding-left:20px}
+</style>
 </head>
 <body>
+<main>
+<header>
+<h1>Awal Marudut Gultom</h1>
+<p><strong>Peneliti keamanan independen (bug hunter)</strong></p>
+<p>Saya menemukan celah keamanan dan melaporkannya secara bertanggung jawab. Dalam 5 bulan pertama, laporan saya telah memperoleh reward dari Google AI VRP dan TikTok.</p>
+</header>
 
-<canvas id="cyberCanvas"></canvas>
-<div id="scanlines"></div>
-<div id="vignette"></div>
+<h2>Hasil sejauh ini</h2>
+<div class="row paid"><div><h3>Google AI VRP</h3><p class="soft">Temuan dengan severity S2, reward sudah diberikan.</p></div><div class="sum">$15.000</div></div>
+<div class="row paid"><div><h3>TikTok Bug Bounty</h3><p class="soft">Laporan valid, reward sudah diberikan.</p></div><div class="sum">$500</div></div>
+<div class="row wait"><div><h3>Google AI VRP, laporan lanjutan</h3><p class="soft">Severity S2. Masih menunggu keputusan reward.</p></div><div class="sum">Menunggu</div></div>
+<div class="row"><div><h3>Temuan valid berstatus duplikat</h3><p class="soft">Celahnya terkonfirmasi, tetapi sudah dilaporkan peneliti lain lebih dulu.</p></div><div class="sum">±10</div></div>
 
-<div class="ctrl-panel">
-  <button class="mode-btn active" data-mode="grid">🌐 Grid</button>
-  <button class="mode-btn" data-mode="tunnel">🌀 Tunnel</button>
-  <button class="mode-btn" data-mode="matrix">💠 Matrix</button>
-</div>
+<h2>Cara saya bekerja</h2>
+<ul>
+<li>Menguji hanya target yang masuk dalam cakupan program.</li>
+<li>Menulis laporan dengan langkah reproduksi dan dampak yang jelas.</li>
+<li>Menjaga kerahasiaan detail celah sampai program mengizinkan publikasi.</li>
+</ul>
 
-<div class="content">
-  <nav>
-    <div class="brand">
-      <img src="hi.png" alt="Awal" onerror="this.src='https://via.placeholder.com/48'">
-      <span class="greeting">Awal Marudut Gultom</span>
-    </div>
-    <div class="Semua_menu">
-      <ul>
-        <li><a href="#Home">Home</a></li>
-        <li><a href="#About">About</a></li>
-        <li><a href="#Skill">Skill</a></li>
-        <li><a href="#Project">Projects</a></li>
-        <li><a href="#Contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <section id="Home" style="text-align: center;">
-    <!-- Video profil bulat dengan class profile-pic-video -->
-    <video autoplay muted loop playsinline class="profile-pic-video">
-      <source src="typewriter-type-fast.mp4" type="video/mp4">
-      <img src="https://via.placeholder.com/150" alt="Awal">
-    </video>
-    <h2 class="Namaku">Awal Marudut Gultom</h2>
-    <p class="tagline">Cyber Security Enthusiast | Python Developer | Network Engineer</p>
-    <p style="max-width:600px; margin:1rem auto;">Menganalisis kerentanan, membangun tools keamanan, dan reverse engineering untuk menemukan celah sistem secara etis.</p>
-  </section>
-
-  <section id="About">
-    <h2 class="section-title">About Me</h2>
-    <p style="background:rgba(0,0,0,0.4); padding:1rem; border-radius:1rem;">Saya belajar <strong>otodidak</strong> dengan fokus pada <strong>keamanan siber</strong> dan pengembangan perangkat lunak. Memiliki pengalaman dalam pengujian penetrasi, pemindaian jaringan, serta analisis sistem. Saat ini, saya sedang mendalami riset mengenai <strong>kerentanan sistem</strong>, mekanisme enkripsi, dan pengembangan <strong>alat keamanan berbasis Python</strong> secara mandiri.</p>
-  </section>
-
-  <section id="Skill">
-    <h2 class="section-title">Technical Skills</h2>
-    <ul class="skill-container">
-      <li class="skill-card">Security & Penetration Testing</li>
-      <li class="skill-card">Reverse Engineering & Malware Analysis</li>
-      <li class="skill-card">Security Scripting & Automation</li>
-      <li class="skill-card">Network & Infrastructure Engineering</li>
-      <li class="skill-card">Hardware Security & Embedded Systems</li>
-      <li class="skill-card">Cybersecurity Research Lab</li>
-    </ul>
-  </section>
-
-  <section id="Project">
-     <h3 class="section-title">Lengkapnya ada di akun tiktok</h3> 
-    <h2 class="section-title">Cybersecurity Projects</h2>
-    <div class="project-grid">
-      <div class="project-card">
-        <img src="Scanport.jpg" alt="port scanner" onerror="this.src='https://via.placeholder.com/300x180?text=Port+Scanner'">
-        <div class="project-info"><h3>Advanced Port Scanner + Banner</h3><p>Multi‑thread Python scanner untuk mendeteksi port terbuka dan grabbing banner service. Digunakan di lab Metasploitable 2.</p><span class="tech-tag">Python</span><span class="tech-tag">socket</span><div><a href="https://github.com/awal123-only/Scanner_port_grab-banner" class="github-link">🔗 GitHub</a></div></div>
-      </div>
-      <div class="project-card">
-        <img src="Vuln.jpg" alt="web vuln scanner" onerror="this.src='https://via.placeholder.com/300x180?text=Web+Vuln'">
-        <div class="project-info"><h3>Web Vulnerability Scanner</h3><p>Mendeteksi SQLi, XSS reflected, Path Traversal. Payload custom.</p><span class="tech-tag">Python</span><span class="tech-tag">requests</span><div><a href="https://github.com/awal123-only/Vuln_scanner/tree/main" class="github-link">🔗 GitHub</a></div></div>
-      </div>
-      <div class="project-card">
-        <img src="idapro.png" alt="reverse engineering" onerror="this.src='https://via.placeholder.com/300x180?text=IDA+Pro'">
-        <div class="project-info"><h3>Analisis Firmware Huawei (AES)</h3><p>Reverse engineering xloader & fastboot terenkripsi AES menggunakan IDA Pro. Identifikasi header dan rutin dekripsi.</p><span class="tech-tag">IDA Pro</span><span class="tech-tag">AES</span><div><a href="#" class="github-link">🔗 Writeup</a></div></div>
-      </div>
-    </div>
-    <div class="video-skill-container"><h3>📹 Demo: Port Scanning di Lab</h3><video controls poster="#"><source src="Myvideo.mp4" type="video/mp4">Browser tidak support video.</video><p class="video-desc">Menjalankan port scanner multi‑thread terhadap Metasploitable 2.</p></div>
-    <div class="video_virus"><h3>📹 Demo: Malware Analysis (Edukasi)</h3><video controls><source src="Virusvideo.mp4" type="video/mp4"></video><p>tujuan edukasi di lab sendiri.</p></div>
-  
-  <!-- Video Project Baru lagi-->
-<div class="video-new-project">
-    <h3>📹 Demo: Membuat Aplikasi Virus defender </h3>
-    <div class="video-wrapper">
-        <video controls poster="path/to/thumbnail.jpg">
-            <source src="antivirus.mp4" type="video/mp4">
-            Browser tidak support video.
-        </video>
-    </div>
-    <p class="video-desc">
-        <span style="color:#818cf8;">Project:</span> "Membuat alat keamanan siber terbaru yang saya kembangkan."
-    </p>
-</div>
-  </section>
-
-  <section id="Contact">
-    <div class="contact-form"><h3>Hubungi Saya</h3><form action="https://formspree.io/f/mjgewyaa" method="POST" target="_blank"><input type="text" name="nama" placeholder="Nama lengkap" required><input type="email" name="email" placeholder="Email" required><textarea name="Message" rows="4" placeholder="Pesan..."></textarea><button type="submit">Kirim Pesan</button></form></div>
-    <div class="Social-media"><h3>Social & Media</h3>
-      <div class="social-item"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/youtube-play.png" alt="youtube"><a href="https://youtube.com/@poordays" target="_blank">YouTube</a></div>
-      <div class="social-item"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/whatsapp.png" alt="whatsapp"><a href="http://wa.me/6285810176672" target="_blank">WhatsApp</a></div>
-      <div class="social-item"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/facebook-new.png" alt="fb"><a href="http://facebook.com/awalread.1" target="_blank">Facebook</a></div>
-      <div class="social-item"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/github.png" alt="github"><a href="https://github.com/awal123-only" target="_blank">GitHub</a></div>
-      <div class="social-item"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/tiktok.png" alt="tiktok"><a href="https://www.tiktok.com/@genzblackhat" target="_blank">TikTok</a></div>
-    </div>
-  </section>
-  <footer class="footer"><p>&copy; 2026 Awal Marudut Gultom — Cybersecurity & Python Portfolio | Cyber Theme</p></footer>
-</div>
-
-<script src="script.js"></script>
-<script src="visitor-tracker.js"></script>
-
+<h2>Kontak</h2>
+<p>Untuk kerja sama, pengujian keamanan, atau peluang kerja, silakan hubungi saya melalui email.</p>
+<p class="soft">Email: <a href="mailto:awalgultom123@gmail.com" style="color:var(--blue)">awalgultom123@gmail.com</a></p>
+</main>
 </body>
 </html>
